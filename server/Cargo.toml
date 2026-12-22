@@ -23,9 +23,9 @@ serde = { version = "=1.0.230", features = ["derive"] }
 tokio = { version = "=1.54.1", features = ["full"] }
 tower = "=0.5.3"
 tower-http = { version = "=0.7.1", features = ["catch-panic"] }
-tracing = "=0.1.44"
+tracing = "=0.1.45"
 tracing-opentelemetry = "=0.34.0"
-tracing-subscriber = { version = "=0.3.23", features = ["std", "registry", "env-filter"] }
+tracing-subscriber = { version = "=0.3.24", features = ["std", "registry", "env-filter"] }
 
 [dev-dependencies]
 serde_json = "=1.0.157"
